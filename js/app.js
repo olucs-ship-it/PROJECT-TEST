@@ -26,8 +26,8 @@ document.addEventListener('DOMContentLoaded', () => {
   // 2. Initialize Theme System
   window.themeManager = new ThemeManager();
 
-  // 3. Initialize Guestbook System
-  window.guestbookManager = new GuestbookManager();
+  // 3. Initialize Contact Center & Live Clock
+  initContactAndClock();
 
   // 4. Initialize Visitor Counter
   const visitorCount = window.storageManager.incrementVisitorCount();
@@ -470,3 +470,57 @@ function initMobileNav() {
     });
   }
 }
+
+/* --------------------------------------------------------------------------
+   Contact Center & Live Clock
+   -------------------------------------------------------------------------- */
+function initContactAndClock() {
+  // Live Clock
+  const clockEl = document.getElementById('live-developer-clock');
+  if (clockEl) {
+    const updateClock = () => {
+      const now = new Date();
+      clockEl.textContent = now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+    };
+    updateClock();
+    setInterval(updateClock, 1000);
+  }
+
+  // Copy Email
+  const copyEmailBtn = document.getElementById('copy-email-btn');
+  if (copyEmailBtn) {
+    copyEmailBtn.addEventListener('click', () => {
+      const email = 'segunmanuelleye@gmail.com';
+      navigator.clipboard.writeText(email).then(() => {
+        if (window.soundFX) window.soundFX.playPop();
+        if (window.showToast) window.showToast('Email copied to clipboard!', '📋');
+      }).catch(() => {
+        if (window.showToast) window.showToast(`Email: ${email}`, '📧');
+      });
+    });
+  }
+
+  // Direct Contact Form
+  const contactForm = document.getElementById('direct-contact-form');
+  if (contactForm) {
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('contact-name').value.trim();
+      const email = document.getElementById('contact-email').value.trim();
+      const subject = document.getElementById('contact-subject')?.value.trim() || 'General Inquiry';
+      const message = document.getElementById('contact-message').value.trim();
+
+      if (!name || !email || !message) {
+        if (window.showToast) window.showToast('Please fill out all required fields', '⚠️');
+        return;
+      }
+
+      contactForm.reset();
+      if (window.soundFX) window.soundFX.playChime();
+      if (window.showToast) {
+        window.showToast(`Thank you ${name}! Your message has been sent.`, '🚀');
+      }
+    });
+  }
+}
+

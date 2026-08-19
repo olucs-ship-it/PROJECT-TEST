@@ -124,42 +124,6 @@ class StorageManager {
     }
   }
 
-  // Guestbook Messages
-  getGuestbook() {
-    const defaultEntries = [
-      {
-        id: 'gb-1',
-        name: 'Elena Rostova',
-        message: 'Incredible attention to UI details and fluid animations! Loved collaborating on the AI analytics platform.',
-        timestamp: '2026-08-14T14:22:00.000Z',
-        avatar: 'ER'
-      },
-      {
-        id: 'gb-2',
-        name: 'David Kim',
-        message: 'The performance optimization work on our enterprise dashboard was top tier. 60fps glassmorphism at its best!',
-        timestamp: '2026-08-17T09:15:00.000Z',
-        avatar: 'DK'
-      }
-    ];
-    return this.get('guestbook', defaultEntries);
-  }
-  addGuestbookEntry(entry) {
-    const entries = this.getGuestbook();
-    entries.unshift(entry);
-    this.set('guestbook', entries);
-    return entries;
-  }
-  deleteGuestbookEntry(id) {
-    let entries = this.getGuestbook();
-    entries = entries.filter(item => item.id !== id);
-    this.set('guestbook', entries);
-    return entries;
-  }
-  clearGuestbook() {
-    this.set('guestbook', []);
-    return [];
-  }
 
   // Visitor Tracking
   incrementVisitorCount() {
