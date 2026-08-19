@@ -1,0 +1,10 @@
+# System & IDE files
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# Node / Scratch (if any)
+node_modules/
+.tmp/

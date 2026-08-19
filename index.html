@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-accent="cyan">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alex Vance | Senior Full-Stack Engineer &amp; AI Systems Architect</title>
+  <meta name="description" content="High-performance developer portfolio showcasing modern full-stack engineering, distributed systems, and AI applications.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+  <!-- Ambient Glow & Interactive Background Canvas -->
+  <canvas id="bg-canvas"></canvas>
+  <div class="ambient-glow-1"></div>
+  <div class="ambient-glow-2"></div>
+
+  <!-- =========================================================================
+       FLOATING HEADER & NAVBAR
+       ========================================================================= -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#hero" class="brand-logo" id="nav-brand-logo">
+        <div class="logo-badge">AV</div>
+        <span>Alex<span class="gradient-text">.dev</span></span>
+      </a>
+
+      <nav class="nav-menu" id="primary-nav-menu">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#testimonials" class="nav-link">Reviews</a>
+        <a href="#contact" class="nav-link">Guestbook &amp; Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn-icon" id="quick-theme-toggle" title="Toggle Theme" aria-label="Toggle Theme">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+        </button>
+        <a href="#contact" class="btn btn-primary" id="header-hire-btn">Hire Me</a>
+        <button class="mobile-toggle" id="mobile-nav-toggle" aria-label="Toggle Menu">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =======================================================================
+         HERO SECTION
+         ======================================================================= -->
+    <section id="hero" class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          
+          <div class="hero-content">
+            <div class="hero-badge-wrap">
+              <span class="pulse-dot"></span>
+              <span class="hero-badge-text">Available for New High-Impact Projects</span>
+            </div>
+
+            <h1 class="hero-title">
+              Crafting <span class="gradient-text">Resilient Systems</span> &amp; Modern Experiences.
+            </h1>
+
+            <div class="hero-role-wrapper">
+              <span>I am a</span>
+              <span class="typewriter-text" id="typewriter-text"></span>
+            </div>
+
+            <p class="hero-description">
+              Specialized in engineering low-latency distributed platforms, scalable microservices, and AI-assisted cloud architectures that deliver exceptional user satisfaction and 99.99% reliability.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary" id="hero-view-projects">
+                <span>Explore Featured Work</span>
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+              </a>
+              <a href="#contact" class="btn btn-secondary" id="hero-contact-btn">
+                <span>Leave a Note / Inquire</span>
+              </a>
+            </div>
+
+            <div class="hero-stats reveal-stagger">
+              <div class="stat-item">
+                <span class="stat-number" data-target="7" data-suffix="+">7+</span>
+                <span class="stat-label">Years of Mastery</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number" data-target="45" data-suffix="+">45+</span>
+                <span class="stat-label">Projects Shipped</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number" data-target="99" data-prefix="" data-suffix=".9%">99.9%</span>
+                <span class="stat-label">Uptime Architecture</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3D Tilt Visual Card -->
+          <div class="hero-visual">
+            <div class="floating-pill pill-top">
+              <span>⚡</span> <span>150k+ QPS Vector Engine</span>
+            </div>
+
+            <div class="hero-card-3d">
+              <div class="avatar-wrapper">
+                <!-- High-End Futuristic Developer Avatar Illustration -->
+                <svg class="avatar-svg" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="400" height="400" fill="url(#avatar-bg)"/>
+                  <circle cx="200" cy="150" r="70" fill="url(#skin-grad)"/>
+                  <path d="M130 140 C130 90, 270 90, 270 140 C270 110, 250 85, 200 85 C150 85, 130 110, 130 140 Z" fill="#0f172a"/>
+                  <!-- Cyber Goggles / Glasses -->
+                  <rect x="155" y="135" width="90" height="24" rx="8" fill="var(--accent-primary)" fill-opacity="0.85"/>
+                  <rect x="165" y="142" width="70" height="10" rx="4" fill="#ffffff" fill-opacity="0.7"/>
+                  <!-- Shoulders & Hoodie -->
+                  <path d="M90 340 C90 240, 310 240, 310 340 Z" fill="#1e293b"/>
+                  <path d="M150 250 L200 320 L250 250 Z" fill="var(--accent-primary)" fill-opacity="0.3"/>
+                  <!-- Decorative Code Matrix Grid in Background -->
+                  <line x1="50" y1="50" x2="350" y2="50" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+                  <line x1="50" y1="100" x2="350" y2="100" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+                  <line x1="50" y1="150" x2="350" y2="150" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+                  <defs>
+                    <linearGradient id="avatar-bg" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#0f172a"/>
+                      <stop offset="1" stop-color="#1e1b4b"/>
+                    </linearGradient>
+                    <linearGradient id="skin-grad" x1="130" y1="80" x2="270" y2="220" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#f8fafc"/>
+                      <stop offset="1" stop-color="#cbd5e1"/>
+                    </linearGradient>
+                  </defs>
+                </svg>
+              </div>
+
+              <div class="hero-card-info">
+                <h3 class="hero-card-name">Alex Vance</h3>
+                <p class="hero-card-role">Staff Engineer &amp; Systems Architect</p>
+                <div class="hero-card-tags">
+                  <span class="mini-tag">TypeScript</span>
+                  <span class="mini-tag">Go / Rust</span>
+                  <span class="mini-tag">Python AI</span>
+                  <span class="mini-tag">Kubernetes</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="floating-pill pill-bottom">
+              <span>🛡️</span> <span>Enterprise Grade Security</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         ABOUT & TERMINAL SECTION
+         ======================================================================= -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <span class="section-tag">Engineering Philosophy</span>
+          <h2 class="section-title">Bridging Code, Cloud &amp; <span class="gradient-text">Human Experience</span></h2>
+          <p class="section-subtitle">A multidisciplinary engineer passionate about distributed computation, elegant interfaces, and autonomous agent ecosystems.</p>
+        </div>
+
+        <div class="about-grid reveal-on-scroll">
+          <!-- Terminal Code Box -->
+          <div class="terminal-card">
+            <div class="terminal-header">
+              <div class="terminal-dots">
+                <span class="t-dot t-red"></span>
+                <span class="t-dot t-yellow"></span>
+                <span class="t-dot t-green"></span>
+              </div>
+              <div class="terminal-title">alex_vance@prod-cluster:~$ cat profile.json</div>
+              <div style="font-size: 0.75rem; color: #8b949e;">JSON</div>
+            </div>
+            <div class="terminal-body">
+              <pre><code>{
+  <span class="code-property">"engineer"</span>: <span class="code-string">"Alex Vance"</span>,
+  <span class="code-property">"location"</span>: <span class="code-string">"San Francisco, CA / Remote"</span>,
+  <span class="code-property">"role"</span>: <span class="code-string">"Staff Full-Stack &amp; AI Architect"</span>,
+  <span class="code-property">"coreCompetencies"</span>: [
+    <span class="code-string">"Distributed Stream Pipelines"</span>,
+    <span class="code-string">"LLM Fine-Tuning &amp; Vector Search"</span>,
+    <span class="code-string">"Ultra-Fast Reactive Web UIs"</span>,
+    <span class="code-string">"Zero-Downtime Multi-Region Deployments"</span>
+  ],
+  <span class="code-property">"philosophy"</span>: <span class="code-string">"Simple abstractions over complex infrastructure."</span>,
+  <span class="code-property">"coffeeToCodeRatio"</span>: <span class="code-number">3.14159</span>,
+  <span class="code-property">"openForOpportunities"</span>: <span class="code-keyword">true</span>
+}</code></pre>
+            </div>
+          </div>
+
+          <!-- Feature Cards Grid -->
+          <div class="about-content-wrap">
+            <h3 style="margin-bottom: 1rem; font-size: 1.6rem;">High-Velocity Delivery with Zero Compromises</h3>
+            <p style="color: var(--text-secondary); margin-bottom: 1.5rem; line-height: 1.7;">
+              I specialize in taking complex technical challenges—from unscalable monolithic backends to sluggish web applications—and re-architecting them into elegant, low-latency solutions.
+            </p>
+
+            <div class="about-features">
+              <div class="feature-box">
+                <span class="feature-icon">⚡</span>
+                <h4 class="feature-title">Real-Time Performance</h4>
+                <p class="feature-desc">Sub-10ms response times with edge caching, WebSockets and optimized event queues.</p>
+              </div>
+              <div class="feature-box">
+                <span class="feature-icon">🧠</span>
+                <h4 class="feature-title">AI &amp; Vector Workflows</h4>
+                <p class="feature-desc">Building autonomous agents, semantic embeddings, and production RAG pipelines.</p>
+              </div>
+              <div class="feature-box">
+                <span class="feature-icon">🎨</span>
+                <h4 class="feature-title">Pixel-Perfect UI/UX</h4>
+                <p class="feature-desc">60 FPS animations, accessible layouts, and modern glassmorphic aesthetics.</p>
+              </div>
+              <div class="feature-box">
+                <span class="feature-icon">🛡️</span>
+                <h4 class="feature-title">Resilient Architecture</h4>
+                <p class="feature-desc">Fault-tolerant Kubernetes clusters, automated chaos tests, and robust security.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SKILLS & TECH STACK SECTION
+         ======================================================================= -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <span class="section-tag">Capabilities</span>
+          <h2 class="section-title">Technical <span class="gradient-text">Mastery &amp; Stack</span></h2>
+          <p class="section-subtitle">A categorized matrix of battle-tested frameworks, cloud infrastructure, and modern development paradigms.</p>
+        </div>
+
+        <div class="skills-nav reveal-on-scroll">
+          <button class="skill-tab-btn active" data-skill-cat="all">All Disciplines</button>
+          <button class="skill-tab-btn" data-skill-cat="frontend">Frontend &amp; UI</button>
+          <button class="skill-tab-btn" data-skill-cat="backend">Backend &amp; Distributed</button>
+          <button class="skill-tab-btn" data-skill-cat="cloud">Cloud &amp; DevOps</button>
+          <button class="skill-tab-btn" data-skill-cat="ai">AI &amp; Vector Data</button>
+        </div>
+
+        <div class="skills-grid reveal-stagger">
+          
+          <!-- Frontend -->
+          <div class="skill-card" data-skill-cat="frontend">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrap">🌐</div>
+              <span class="skill-level-badge">98% Mastery</span>
+            </div>
+            <h4 class="skill-name">TypeScript / Modern JS</h4>
+            <p class="skill-exp">7+ Years Production Experience</p>
+            <div class="skill-progress-bar">
+              <div class="skill-progress-fill" data-level="98%"></div>
+            </div>
+          </div>
+
+          <div class="skill-card" data-skill-cat="frontend">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrap">⚛️</div>
+              <span class="skill-level-badge">95% Mastery</span>
+            </div>
+            <h4 class="skill-name">React / Next.js / Vanilla UI</h4>
+            <p class="skill-exp">6+ Years • SSR &amp; State Optimization</p>
+            <div class="skill-progress-bar">
+              <div class="skill-progress-fill" data-level="95%"></div>
+            </div>
+          </div>
+
+          <div class="skill-card" data-skill-cat="frontend">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrap">🎨</div>
+              <span class="skill-level-badge">94% Mastery</span>
+            </div>
+            <h4 class="skill-name">Modern CSS / Canvas / WebGL</h4>
+            <p class="skill-exp">Fluid Tokens • 60FPS Micro-Animations</p>
+            <div class="skill-progress-bar">
+              <div class="skill-progress-fill" data-level="94%"></div>
+            </div>
+          </div>
+
+          <!-- Backend -->
+          <div class="skill-card" data-skill-cat="backend">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrap">🚀</div>
+              <span class="skill-level-badge">96% Mastery</span>
+            </div>
+            <h4 class="skill-name">Node.js &amp; Go (Golang)</h4>
+            <p class="skill-exp">High Concurrency Microservices &amp; gRPC</p>
+            <div class="skill-progress-bar">
+              <div class="skill-progress-fill" data-level="96%"></div>
+            </div>
+          </div>
+
+          <div class="skill-card" data-skill-cat="backend">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrap">🗄️</div>
+              <span class="skill-level-badge">92% Mastery</span>
+            </div>
+            <h4 class="skill-name">PostgreSQL &amp; Redis</h4>
+            <p class="skill-exp">Query Tuning • Partitioning • Sharding</p>
+            <div class="skill-progress-bar">
+              <div class="skill-progress-fill" data-level="92%"></div>
+            </div>
+          </div>
+
+          <!-- Cloud / DevOps -->
+          <div class="skill-card" data-skill-cat="cloud">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrap">☁️</div>
+              <span class="skill-level-badge">90% Mastery</span>
+            </div>
+            <h4 class="skill-name">AWS / GCP &amp; Kubernetes</h4>
+            <p class="skill-exp">Terraform • EKS • Multi-Zone Clusters</p>
+            <div class="skill-progress-bar">
+              <div class="skill-progress-fill" data-level="90%"></div>
+            </div>
+          </div>
+
+          <!-- AI & Vector -->
+          <div class="skill-card" data-skill-cat="ai">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrap">🤖</div>
+              <span class="skill-level-badge">93% Mastery</span>
+            </div>
+            <h4 class="skill-name">Python &amp; FastVector RAG</h4>
+            <p class="skill-exp">LangChain • LlamaIndex • Pinecone/Qdrant</p>
+            <div class="skill-progress-bar">
+              <div class="skill-progress-fill" data-level="93%"></div>
+            </div>
+          </div>
+
+          <div class="skill-card" data-skill-cat="ai">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrap">🧪</div>
+              <span class="skill-level-badge">88% Mastery</span>
+            </div>
+            <h4 class="skill-name">Autonomous Agent Architectures</h4>
+            <p class="skill-exp">Function Calling • Self-Healing Workflows</p>
+            <div class="skill-progress-bar">
+              <div class="skill-progress-fill" data-level="88%"></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         FEATURED PROJECTS SHOWCASE
+         ======================================================================= -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <span class="section-tag">Portfolio Showcase</span>
+          <h2 class="section-title">Selected <span class="gradient-text">Featured Work</span></h2>
+          <p class="section-subtitle">Real-world production platforms, open-source utilities, and AI applications with live demos and architecture breakdowns.</p>
+        </div>
+
+        <!-- Filter & Search Bar -->
+        <div class="projects-filter-bar reveal-on-scroll">
+          <div class="filter-tabs">
+            <button class="filter-btn active" data-filter="all">All Projects</button>
+            <button class="filter-btn" data-filter="ai">AI &amp; Vector</button>
+            <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+            <button class="filter-btn" data-filter="cloud">Cloud / DB</button>
+            <button class="filter-btn" data-filter="opensource">Open Source</button>
+            <button class="filter-btn" data-filter="saved">⭐ Saved / Bookmarked</button>
+          </div>
+
+          <div class="search-wrap">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="project-search-input" class="search-input" placeholder="Search by name or tech stack...">
+          </div>
+        </div>
+
+        <!-- Projects Grid -->
+        <div id="projects-grid" class="projects-grid reveal-stagger">
+          <!-- Dynamically populated via projects-data.js and app.js -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         EXPERIENCE & MILESTONES
+         ======================================================================= -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <span class="section-tag">Career Trajectory</span>
+          <h2 class="section-title">Professional <span class="gradient-text">Milestones</span></h2>
+          <p class="section-subtitle">Track record of technical leadership, scaling infrastructures, and shipping high-value software.</p>
+        </div>
+
+        <div class="timeline reveal-on-scroll">
+          
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <h3 class="timeline-role">Staff Cloud Architect &amp; Tech Lead</h3>
+                <span class="timeline-period">2023 — Present</span>
+              </div>
+              <p class="timeline-company">Vanguard Systems • San Francisco, CA</p>
+              <p class="timeline-desc">
+                Spearheaded the migration of a legacy monolithic enterprise platform to a distributed Kubernetes microservices cluster, slashing cloud operational costs by 34% and boosting system throughput by 300%. Directed a team of 12 senior engineers.
+              </p>
+              <div class="timeline-tags">
+                <span class="project-tag">Kubernetes</span>
+                <span class="project-tag">Go</span>
+                <span class="project-tag">FastAPI</span>
+                <span class="project-tag">Kafka</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <h3 class="timeline-role">Senior Full-Stack Engineer</h3>
+                <span class="timeline-period">2021 — 2023</span>
+              </div>
+              <p class="timeline-company">HyperScale Labs • New York, NY</p>
+              <p class="timeline-desc">
+                Architected high-concurrency real-time collaboration canvas with WebSockets and CRDT synchronization, enabling 50k concurrent active daily creators with sub-15ms sync latency.
+              </p>
+              <div class="timeline-tags">
+                <span class="project-tag">TypeScript</span>
+                <span class="project-tag">React</span>
+                <span class="project-tag">WebSockets</span>
+                <span class="project-tag">Redis</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <h3 class="timeline-role">Full-Stack Software Engineer</h3>
+                <span class="timeline-period">2019 — 2021</span>
+              </div>
+              <p class="timeline-company">Aetheria Software Solutions</p>
+              <p class="timeline-desc">
+                Engineered consumer-facing web portals and RESTful microservices, implemented automated CI/CD pipelines, and improved test coverage from 42% to 94%.
+              </p>
+              <div class="timeline-tags">
+                <span class="project-tag">Node.js</span>
+                <span class="project-tag">PostgreSQL</span>
+                <span class="project-tag">Docker</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         TESTIMONIALS SECTION
+         ======================================================================= -->
+    <section id="testimonials" class="section">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <span class="section-tag">Endorsements</span>
+          <h2 class="section-title">What Collaborators <span class="gradient-text">Say</span></h2>
+          <p class="section-subtitle">Feedback from engineering leaders, founders, and cross-functional partners.</p>
+        </div>
+
+        <div class="testimonials-grid reveal-stagger">
+          
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-quote">
+              "Alex transformed our core API architecture. What used to bottleneck our mobile client now executes with instant sub-10ms queries. One of the most talented engineers I've had the pleasure to lead."
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">MS</div>
+              <div>
+                <div class="author-name">Marcus Sterling</div>
+                <div class="author-role">CTO at Vanguard Systems</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-quote">
+              "The rare engineer who possesses deep backend systems knowledge alongside an obsessive eye for UI polish and micro-interactions. Shipped our AI observability platform ahead of schedule!"
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">SL</div>
+              <div>
+                <div class="author-name">Sarah Lin</div>
+                <div class="author-role">VP of Product at HyperScale</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-quote">
+              "Outstanding problem solver. Alex took our vector similarity search engine from prototype to production handling over 100k queries per second with zero downtime."
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar">JK</div>
+              <div>
+                <div class="author-name">Julian Kramer</div>
+                <div class="author-role">Principal Architect at Synapse AI</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         INTERACTIVE GUESTBOOK & CONTACT SECTION (WEBSTORAGE)
+         ======================================================================= -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <span class="section-tag">Let's Connect &amp; Collaborate</span>
+          <h2 class="section-title">Interactive <span class="gradient-text">Guestbook &amp; Inbox</span></h2>
+          <p class="section-subtitle">Leave a public note, testimonial, or send a direct inquiry. All messages and preferences persist locally in your browser!</p>
+        </div>
+
+        <div class="contact-grid reveal-on-scroll">
+          
+          <!-- Left Column: Direct Contact & Live Clock -->
+          <div class="contact-card">
+            <h3 class="contact-card-title">Initiate a Conversation</h3>
+            <p class="contact-card-subtitle">Have an ambitious project in mind, or seeking a technical leader for your engineering organization?</p>
+
+            <!-- Live Developer Timezone Clock -->
+            <div class="clock-widget">
+              <div class="clock-info">
+                <span class="clock-label">Current Local Time</span>
+                <span id="live-developer-clock" class="clock-time">--:--:--</span>
+              </div>
+              <div class="clock-status">
+                <span class="pulse-dot"></span>
+                <span>Online &amp; Active</span>
+              </div>
+            </div>
+
+            <!-- Direct Email Copy Box -->
+            <div class="copy-email-box">
+              <div class="email-address">alex.dev@example.com</div>
+              <button class="copy-btn" id="copy-email-btn">📋 Copy Email</button>
+            </div>
+
+            <!-- Direct Message Form -->
+            <form id="direct-contact-form">
+              <div class="form-group">
+                <label for="contact-name" class="form-label">Your Name</label>
+                <input type="text" id="contact-name" class="form-input" placeholder="e.g. Rachel Adams" required>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email" class="form-label">Email Address</label>
+                <input type="email" id="contact-email" class="form-input" placeholder="rachel@company.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message" class="form-label">Project Details / Message</label>
+                <textarea id="contact-message" class="form-textarea" placeholder="Tell me about your timeline, tech stack, and goals..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                <span>Send Direct Inquiry</span> 🚀
+              </button>
+            </form>
+          </div>
+
+          <!-- Right Column: Interactive Guestbook (WebStorage) -->
+          <div class="guestbook-card">
+            <div class="guestbook-feed-header">
+              <div>
+                <h3 class="guestbook-title" style="margin-bottom: 0.2rem;">Community Guestbook</h3>
+                <span class="guestbook-count" id="guestbook-count">Loading messages...</span>
+              </div>
+              <div class="guestbook-actions">
+                <button class="guestbook-action-btn" id="export-guestbook-btn" title="Export as JSON file">📥 Export JSON</button>
+                <button class="guestbook-action-btn" id="clear-guestbook-btn" title="Clear all local messages">🧹 Clear</button>
+              </div>
+            </div>
+
+            <p class="guestbook-subtitle">Entries stored in your browser's persistent <code class="mono-text" style="color: var(--accent-primary);">localStorage</code>.</p>
+
+            <!-- Scrollable Guestbook Entries Stream -->
+            <div class="guestbook-entries" id="guestbook-entries">
+              <!-- Rendered dynamically by guestbook.js -->
+            </div>
+
+            <!-- Add Guestbook Entry Form -->
+            <form id="guestbook-form" style="border-top: 1px solid var(--border-subtle); padding-top: 1.25rem;">
+              <div class="form-group">
+                <label for="gb-name" class="form-label">Your Name / Handle</label>
+                <input type="text" id="gb-name" class="form-input" placeholder="e.g. Jordan Miller" required>
+              </div>
+
+              <div class="form-group">
+                <label for="gb-message" class="form-label">Leave a Public Note / Feedback</label>
+                <input type="text" id="gb-message" class="form-input" placeholder="e.g. Loved the WebStorage project showcase! Great UI." required>
+              </div>
+
+              <button type="submit" class="btn btn-secondary" style="width: 100%;">
+                <span>Post to Guestbook</span> ✨
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       FOOTER
+       ========================================================================= -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-text">
+        <p>&copy; 2026 Alex Vance. Engineered with pure HTML, CSS, and Vanilla JavaScript.</p>
+        <p style="font-size: 0.8rem; margin-top: 0.35rem; color: var(--text-muted);">
+          Total Local Visitors Logged: <strong id="visitor-count-badge" style="color: var(--accent-primary);">0</strong>
+        </p>
+      </div>
+
+      <div class="footer-socials">
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn-icon" title="GitHub">
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="btn-icon" title="LinkedIn">
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+        </a>
+        <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="btn-icon" title="X (Twitter)">
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       THEME & CUSTOMIZATION STUDIO FLOATING DRAWER
+       ========================================================================= -->
+  <button id="customizer-toggle" class="customizer-toggle-btn" title="Customize Themes &amp; Colors" aria-label="Open Theme Studio">
+    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg>
+  </button>
+
+  <div id="customizer-panel" class="customizer-panel">
+    <div class="customizer-title">
+      <span>Theme &amp; Style Studio</span>
+      <button id="customizer-close" style="color: var(--text-muted); font-size: 1.1rem;">✕</button>
+    </div>
+
+    <!-- Theme Modes -->
+    <div class="customizer-section-title">Color Mode (WebStorage)</div>
+    <div class="theme-mode-options">
+      <button class="theme-option-btn active" data-theme-val="dark">
+        <span>🌙</span> Dark
+      </button>
+      <button class="theme-option-btn" data-theme-val="light">
+        <span>☀️</span> Light
+      </button>
+      <button class="theme-option-btn" data-theme-val="cyberpunk">
+        <span>⚡</span> Cyber
+      </button>
+    </div>
+
+    <!-- Accent Palettes -->
+    <div class="customizer-section-title">Accent Palette</div>
+    <div class="accent-color-options">
+      <button class="accent-swatch swatch-cyan active" data-accent-val="cyan" title="Electric Cyan"></button>
+      <button class="accent-swatch swatch-violet" data-accent-val="violet" title="Neon Violet"></button>
+      <button class="accent-swatch swatch-emerald" data-accent-val="emerald" title="Emerald Matrix"></button>
+      <button class="accent-swatch swatch-amber" data-accent-val="amber" title="Solar Gold"></button>
+      <button class="accent-swatch swatch-crimson" data-accent-val="crimson" title="Crimson Ember"></button>
+    </div>
+
+    <!-- Micro Sound Effects Toggle -->
+    <div class="toggle-switch-row">
+      <span class="toggle-label">Interactive Sound FX</span>
+      <label class="switch">
+        <input type="checkbox" id="sound-toggle-input">
+        <span class="slider"></span>
+      </label>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       PROJECT QUICKVIEW MODAL
+       ========================================================================= -->
+  <div id="project-modal-overlay" class="modal-overlay">
+    <div class="modal-card">
+      <button id="project-modal-close" class="modal-close-btn" aria-label="Close modal">✕</button>
+      <div id="project-modal-content">
+        <!-- Injected dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container"></div>
+
+  <!-- JavaScript Modules -->
+  <script src="js/storage.js"></script>
+  <script src="js/sound-fx.js"></script>
+  <script src="js/canvas-bg.js"></script>
+  <script src="js/projects-data.js"></script>
+  <script src="js/guestbook.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
