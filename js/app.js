@@ -66,10 +66,10 @@ function initTypewriter() {
   if (!typewriterEl) return;
 
   const roles = [
-    'Senior Full-Stack Engineer',
-    'AI Systems Architect',
-    'High-Performance UI Craftsman',
-    'Distributed Systems Builder'
+    'UI/UX Designer',
+    'Visual Artist',
+    'Brand Strategist',
+    'Creative Problem Solver'
   ];
 
   let roleIndex = 0;

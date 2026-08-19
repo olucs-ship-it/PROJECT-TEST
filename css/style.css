@@ -3,39 +3,39 @@
    ========================================================================== */
 
 :root {
-  /* Default Theme: Dark Matrix / Neo-Modern */
-  --bg-primary: #0a0c10;
-  --bg-secondary: #111622;
-  --bg-tertiary: #182030;
-  --bg-glass: rgba(17, 24, 39, 0.75);
-  --bg-glass-strong: rgba(17, 24, 39, 0.9);
-  --bg-glass-card: rgba(22, 30, 46, 0.6);
-  --bg-glass-hover: rgba(30, 41, 59, 0.75);
+  /* Default Theme: Dark — inspired by oluxdesygn.com.ng palette */
+  --bg-primary: #0C1406;
+  --bg-secondary: #111a0c;
+  --bg-tertiary: #1a2612;
+  --bg-glass: rgba(12, 20, 6, 0.75);
+  --bg-glass-strong: rgba(12, 20, 6, 0.9);
+  --bg-glass-card: rgba(26, 38, 18, 0.6);
+  --bg-glass-hover: rgba(40, 58, 28, 0.75);
 
-  /* Primary Accent - Cyan / Azure (Default) */
-  --accent-primary: #00f2fe;
-  --accent-secondary: #4facfe;
-  --accent-gradient: linear-gradient(135deg, #00f2fe 0%, #4facfe 100%);
-  --accent-glow: rgba(0, 242, 254, 0.35);
-  --accent-glow-subtle: rgba(0, 242, 254, 0.12);
-  --accent-text: #00f2fe;
+  /* Primary Accent — Signature Green from oluxdesygn.com.ng */
+  --accent-primary: #54B435;
+  --accent-secondary: #379237;
+  --accent-gradient: linear-gradient(135deg, #54B435 0%, #379237 100%);
+  --accent-glow: rgba(84, 180, 53, 0.35);
+  --accent-glow-subtle: rgba(84, 180, 53, 0.12);
+  --accent-text: #54B435;
 
   /* Secondary Complementary Accents */
   --color-purple: #8b5cf6;
   --color-pink: #ec4899;
-  --color-emerald: #10b981;
+  --color-emerald: #54B435;
   --color-amber: #f59e0b;
   --color-rose: #f43f5e;
 
-  /* Text & Neutral Colors */
+  /* Text & Neutral Colors — from the Astra palette */
   --text-primary: #f8fafc;
   --text-secondary: #94a3b8;
   --text-muted: #64748b;
-  --text-inverse: #0f172a;
+  --text-inverse: #0F172A;
 
   /* Borders & Dividers */
   --border-subtle: rgba(255, 255, 255, 0.08);
-  --border-focus: rgba(0, 242, 254, 0.6);
+  --border-focus: rgba(84, 180, 53, 0.6);
   --border-glass: rgba(255, 255, 255, 0.12);
 
   /* Shadows */
@@ -44,9 +44,9 @@
   --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.45);
   --shadow-glow: 0 0 30px var(--accent-glow);
 
-  /* Typography */
-  --font-heading: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  /* Typography — Matching oluxdesygn.com.ng */
+  --font-heading: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-body: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
 
   /* Layout & Spacing */
@@ -69,19 +69,19 @@
    THEME VARIANTS
    ========================================================================== */
 
-/* Light Theme */
+/* Light Theme — using oluxdesygn.com.ng's light palette */
 [data-theme="light"] {
-  --bg-primary: #f8fafc;
-  --bg-secondary: #ffffff;
-  --bg-tertiary: #f1f5f9;
-  --bg-glass: rgba(255, 255, 255, 0.85);
-  --bg-glass-strong: rgba(255, 255, 255, 0.95);
+  --bg-primary: #EDFBE2;
+  --bg-secondary: #FFFFFF;
+  --bg-tertiary: #D5EAD8;
+  --bg-glass: rgba(237, 251, 226, 0.85);
+  --bg-glass-strong: rgba(237, 251, 226, 0.95);
   --bg-glass-card: rgba(255, 255, 255, 0.75);
-  --bg-glass-hover: rgba(241, 245, 249, 0.9);
+  --bg-glass-hover: rgba(213, 234, 216, 0.9);
 
-  --text-primary: #0f172a;
-  --text-secondary: #475569;
-  --text-muted: #94a3b8;
+  --text-primary: #0F172A;
+  --text-secondary: #2F3B40;
+  --text-muted: #64748b;
   --text-inverse: #ffffff;
 
   --border-subtle: rgba(15, 23, 42, 0.08);
@@ -122,12 +122,12 @@
 
 /* Accent Color Presets (Dynamically toggled) */
 [data-accent="cyan"] {
-  --accent-primary: #00f2fe;
-  --accent-secondary: #4facfe;
-  --accent-gradient: linear-gradient(135deg, #00f2fe 0%, #4facfe 100%);
-  --accent-glow: rgba(0, 242, 254, 0.4);
-  --accent-glow-subtle: rgba(0, 242, 254, 0.12);
-  --accent-text: #00f2fe;
+  --accent-primary: #54B435;
+  --accent-secondary: #379237;
+  --accent-gradient: linear-gradient(135deg, #54B435 0%, #379237 100%);
+  --accent-glow: rgba(84, 180, 53, 0.4);
+  --accent-glow-subtle: rgba(84, 180, 53, 0.12);
+  --accent-text: #54B435;
 }
 
 [data-accent="violet"] {
